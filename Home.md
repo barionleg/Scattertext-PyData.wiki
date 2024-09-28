@@ -18,6 +18,15 @@ linked
 
 ![image](https://github.com/user-attachments/assets/5a3534f6-003c-4421-a7f1-c73aa7d33009)
 
+https://barionleg.github.io/Scattertext-PyData/output/Conventions2012ScattertextLog.html
+
+![image](https://github.com/user-attachments/assets/f55a1f50-96fb-4677-82cb-10ef53009554)
+
+https://barionleg.github.io/Scattertext-PyData/output/Conventions2012ScattertextRankData.html
+
+![image](https://github.com/user-attachments/assets/eeffc7d7-157c-49cc-9ef1-2ac1cb826f03)
+
+
 
 .. and maßor or gifts ...
 
