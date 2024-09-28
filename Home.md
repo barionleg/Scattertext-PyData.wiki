@@ -26,7 +26,27 @@ https://barionleg.github.io/Scattertext-PyData/output/Conventions2012Scattertext
 
 ![image](https://github.com/user-attachments/assets/eeffc7d7-157c-49cc-9ef1-2ac1cb826f03)
 
+https://barionleg.github.io/Scattertext-PyData/output/Conventions2012ScattertextRankDataJitter.html
 
+![image](https://github.com/user-attachments/assets/06ea73c4-540c-4665-b403-26e02fb8e25c)
+
+https://barionleg.github.io/Scattertext-PyData/output/Conventions2012ScattertextRankDefault.html
+
+![image](https://github.com/user-attachments/assets/86af70b3-4027-4249-8eb5-8c5653323901)
+
+https://barionleg.github.io/Scattertext-PyData/output/Conventions2012ScattertextScale.html
+
+![image](https://github.com/user-attachments/assets/21f0c0c5-c1f7-4002-91af-87757afc90ae)
+
+https://barionleg.github.io/Scattertext-PyData/output/CornervsLog.html
+
+![image](https://github.com/user-attachments/assets/e74dd66c-b922-4a76-8b76-5e850576f274)
+
+https://barionleg.github.io/Scattertext-PyData/output/demo_similarity_gensim.html
+
+![image](https://github.com/user-attachments/assets/00dba955-7c74-4a05-9a99-76eebaee38e7)
+
+more links: https://github.com/barionleg/Scattertext-PyData/tree/master/output
 
 .. and maßor or gifts ...
 
