@@ -32,12 +32,15 @@ https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html
 
 ![image](https://github.com/user-attachments/assets/6f473500-a7a7-4cfa-a3ab-5b19af94ea4b)
 
-# CNO
+# [CNO](https://de.wikipedia.org/wiki/Bethe-Weizsäcker-Zyklus)
 
+![image](https://github.com/user-attachments/assets/fd042921-b4c7-4f8c-95cc-92e7657a60a9)
 
 
 여러 핵융합 반응의 온도에 따른 효율 변화 비교
 
+# [Ewolucja gwiazd](https://slideplayer.pl/slide/12378650/)
 
+https://slideplayer.pl/slide/12378650/
 
-![image](https://github.com/user-attachments/assets/fd042921-b4c7-4f8c-95cc-92e7657a60a9)
+![image](https://github.com/user-attachments/assets/56a6eca2-8e93-4f4e-9579-80e6e890b674)
