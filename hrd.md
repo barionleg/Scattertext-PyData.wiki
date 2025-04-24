@@ -20,4 +20,15 @@ https://barionleg.github.io/Scattertext-PyData/output/Conventions2012Gender.html
 
 ![image](https://github.com/user-attachments/assets/aee38940-c06e-49ee-bcd9-a051e75035c7)
 
+# [nuct-cc-many-body-methods](https://github.com/composarc/nuct-cc-many-body-methods/wiki)
+
+https://github.com/composarc/nuct-cc-many-body-methods/wiki
+
+![see](https://github.com/composarc/nuct-cc-many-body-methods/blob/gh-pages/doc/web/images/baryongenesis_3b_three_bodys_effect.gif)
+
+# [chart nuclides](https://github.com/aibolem/chart-nuclide/wiki)
+
+https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html
+
+![image](https://github.com/user-attachments/assets/6f473500-a7a7-4cfa-a3ab-5b19af94ea4b)
 
