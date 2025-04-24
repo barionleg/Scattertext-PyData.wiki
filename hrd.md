@@ -32,3 +32,12 @@ https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html
 
 ![image](https://github.com/user-attachments/assets/6f473500-a7a7-4cfa-a3ab-5b19af94ea4b)
 
+# CNO
+
+
+
+여러 핵융합 반응의 온도에 따른 효율 변화 비교
+
+
+
+![image](https://github.com/user-attachments/assets/fd042921-b4c7-4f8c-95cc-92e7657a60a9)
