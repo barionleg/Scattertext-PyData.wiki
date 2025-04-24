@@ -14,3 +14,10 @@
 https://barionleg.github.io/Scattertext-PyData/output/demo_similarity_gensim.html
 
 ![image](https://github.com/user-attachments/assets/a2cf6db2-8341-4226-b7ac-75dcf811738f)
+
+
+https://barionleg.github.io/Scattertext-PyData/output/Conventions2012Gender.html
+
+![image](https://github.com/user-attachments/assets/aee38940-c06e-49ee-bcd9-a051e75035c7)
+
+
