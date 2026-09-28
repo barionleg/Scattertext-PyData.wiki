@@ -1,4 +1,4 @@
-# [HRd](https://github.com/barionleg/Scattertext-PyData/wiki/hrd)
+# [HRd](https://github.com/aibolem/chart-nuclide/tree/main/kodbok)
 
 ## диаграмма [Герцшпрунга-Рассела](https://ru.wikipedia.org/wiki/Диаграмма_Герцшпрунга_—_Рассела)
 
